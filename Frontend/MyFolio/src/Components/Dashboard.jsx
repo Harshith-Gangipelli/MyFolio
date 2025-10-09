@@ -27,7 +27,7 @@ const Dashboard = () => {
           </div>
           <div className=' w-8/12 h-[28rem] rounded-lg p-4 gap-4 bg-slate-400'>
               <h1>Hello {user?.userInfo}..</h1>
-              <h1>wellcome to skillifyMe</h1>
+              <h1>wellcome to MyFolio</h1>
               <button className=' rounded-lg my-3 hover:bg-sky-800 bg-[#2A3467] p-2 font-bold text-white'
               onClick={()=>{
                 navigate("/folio");
